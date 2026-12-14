@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ИИ/Обычные промты/Поиск противоречий.md",
+                "file": "ИИ/Обычные промты/Без названия.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Поиск противоречий"
+              "title": "Без названия"
             }
           }
         ]
@@ -204,6 +204,7 @@
   },
   "active": "4875e443e8fd0f04",
   "lastOpenFiles": [
+    "ИИ/Обычные промты/Без названия.md",
     "ИИ/Промт-инженерия/Библиотека промтов.md",
     "ИИ/Промт-инженерия/Промт-каркас SA.md",
     "ИИ/Промт-инженерия/Решения по скиллам.md",
@@ -236,7 +237,6 @@
     "Навыки и Книги/System Design/Сетевая безопасность.md",
     "Навыки и Книги/System Design/Вопросы - API, security, data и NFR.md",
     "Навыки и Книги/System Design/Вопросы - distributed systems и микросервисы.md",
-    "Навыки и Книги/System Design/System Design.md",
     "Навыки и Книги/System Design",
     "Текстовый документ.txt",
     "New file",
